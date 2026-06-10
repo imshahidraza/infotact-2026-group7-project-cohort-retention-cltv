@@ -216,3 +216,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Infotact internship data exclusions
+data/
+*.csv
+*.xlsx
+*.sqlite
+*.db
