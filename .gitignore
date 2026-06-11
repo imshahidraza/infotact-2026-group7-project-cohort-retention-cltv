@@ -223,3 +223,11 @@ data/
 *.xlsx
 *.sqlite
 *.db
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment files
+.env
+venv/
+__pycache__/
