@@ -44,5 +44,8 @@ The dataset is intentionally excluded from GitHub using .gitignore in compliance
 
 ## Day 1 Summary
 - Loaded dataset (885,129 rows, 9 columns)
-- Handled missing values in category_code and brand
-- Dataset spans Sept 2020 - Feb 2021 ~ 6 months
+- Dataset spans Sept 2020 - Feb 2021 (6 months)
+- Event types: view (793,748), cart (54,035), purchase (37,346)
+- Handled missing values in category_code (26.7%) and brand (24.0%) — filled with 'unknown'
+- Dropped 165 rows with missing user_session
+- Final cleaned shape: (884,964, 9)
