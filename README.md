@@ -23,3 +23,25 @@ This project focuses on performing Cohort Retention Analysis and Customer Lifeti
 - SQL
 - Matplotlib / Seaborn
 - Git & GitHub
+## Dataset Instructions
+
+This project uses the **ecommerce-events-history-in-electronics-store** dataset from Kaggle.
+
+As per Infotact's GitHub guidelines, the raw dataset is **not included in this repository** to maintain proper data handling practices.
+
+### Dataset Source
+
+Kaggle Dataset:
+https://www.kaggle.com/datasets/mkechinov/ecommerce-events-history-in-electronics-store
+
+### How to Use
+
+1. Download the dataset from the Kaggle link above.
+2. Create a local `data/` folder if it does not already exist.
+3. Place the downloaded dataset file inside the `data/` directory.
+4. Run the notebooks and scripts using the local dataset copy.
+
+
+### Note
+
+The dataset is intentionally excluded from GitHub using `.gitignore` in compliance with Infotact Technical Internship guidelines, which prohibit uploading raw datasets to public or private repositories.
