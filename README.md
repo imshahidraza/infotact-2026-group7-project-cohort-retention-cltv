@@ -49,3 +49,8 @@ The dataset is intentionally excluded from GitHub using .gitignore in compliance
 - Handled missing values in category_code (26.7%) and brand (24.0%) — filled with 'unknown'
 - Dropped 165 rows with missing user_session
 - Final cleaned shape: (884,964, 9)
+
+## Day 2 Summary - Duplicate Removal
+- Found 652 fully duplicate rows
+- Removed duplicates → final cleaned shape: (884,312, 9)
+- Dataset is now clean and ready to analyse
