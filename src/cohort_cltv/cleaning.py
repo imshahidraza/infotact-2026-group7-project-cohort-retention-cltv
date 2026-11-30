@@ -105,7 +105,7 @@ def clean_events(raw: pd.DataFrame) -> tuple[pd.DataFrame, CleaningReport]:
     df["category_code"] = df["category_code"].fillna("unknown")
     parts = df["category_code"].str.split(".", n=2, expand=True).reindex(columns=[0, 1])  # codes may be dotless
     df["category_main"] = parts[0]
-    df["category_sub"] = parts[1].fillna("(none)")
+    df["category_sub"] = parts[1].astype("string").fillna("(none)")
     report.flag("Rows with missing user_session", df["user_session"].isna().sum())
 
     # 7. extreme purchase prices: flagged, not removed
