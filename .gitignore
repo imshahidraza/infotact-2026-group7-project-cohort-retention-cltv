@@ -231,3 +231,7 @@ data/
 .env
 venv/
 __pycache__/
+
+# Customer-level analysis outputs (aggregated reports in reports/ are committed)
+outputs/
+notebooks/.ipynb_checkpoints/

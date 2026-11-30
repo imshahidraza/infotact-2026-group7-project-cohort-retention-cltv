@@ -1,0 +1,107 @@
+{
+  "period_start": "2020-09-01 00:12:50",
+  "period_end": "2021-02-14 23:58:08",
+  "events": 425155,
+  "users": 47000,
+  "customers": 10982,
+  "transactions": 15626,
+  "revenue": 5219227.68,
+  "aov": 334.00919493152435,
+  "revenue_per_customer": 475.2529302494992,
+  "view_to_purchase": 0.2336595744680851,
+  "cart_to_purchase": 0.4287833827893175,
+  "cart_abandonment": 0.5690300058183027,
+  "repeat_rate": 0.24977235476233836,
+  "repeat_within_30d": 0.15172955974842767,
+  "repeat_within_60d": 0.24119611414693382,
+  "repeat_within_90d": 0.31877275091003643,
+  "median_days_to_second": 26.0,
+  "pooled_retention": {
+    "1": 0.14441033512407264,
+    "2": 0.13442810769524538,
+    "3": 0.12188552188552189,
+    "4": 0.10601719197707736
+  },
+  "m1_best": [
+    "2020-10",
+    0.15692503176620076
+  ],
+  "m1_worst": [
+    "2020-11",
+    0.13806793118659022
+  ],
+  "m1_pooled": 0.14441033512407264,
+  "returning_revenue_share": 0.2115184471894749,
+  "clv_horizon": 6,
+  "clv_total": 2807203.6947403997,
+  "clv_mean": 255.61862090151155,
+  "clv_profit_total": 561440.7389480799,
+  "clv_concentration": {
+    "top_1pct_share": 0.06977462366448196,
+    "top_10pct_share": 0.31783336821406655,
+    "top_20pct_share": 0.4589150774749153,
+    "gini": 0.3631934863442405
+  },
+  "revenue_concentration": {
+    "top_1pct_share": 0.06948511010349333,
+    "top_10pct_share": 0.3567266335466706,
+    "top_20pct_share": 0.5469342736165134,
+    "gini": 0.5346660683880833
+  },
+  "classic": {
+    "aov": 334.00919493152435,
+    "purchase_frequency": 1.4228737934802405,
+    "repeat_rate": 0.24977235476233836,
+    "churn_rate": 0.7502276452376616,
+    "lifespan_windows": 1.3329287534895011,
+    "cltv_revenue": 633.4782959096977,
+    "cltv_profit": 126.69565918193956
+  },
+  "holdout": {
+    "calibration_end": "2021-01-03 00:00:00",
+    "holdout_weeks": 6,
+    "customers_scored": 8045,
+    "actual_total_txns": 1681.0,
+    "actual_total_revenue": 534549.27,
+    "predicted_total_revenue": 641009.8958260843,
+    "model": {
+      "total_predicted": 1919.2764887990547,
+      "mae": 0.3404006999811768,
+      "rmse": 0.538291485510196,
+      "corr": 0.34515679092937124,
+      "top_decile_capture": 0.32837596668649616
+    },
+    "baseline_naive_rate": {
+      "total_predicted": 2064.0591066022716,
+      "mae": 0.3313001872622219,
+      "rmse": 0.9310995279376346,
+      "corr": 0.24729289821719327,
+      "top_decile_capture": 0.3182629387269482
+    },
+    "baseline_population_mean": {
+      "total_predicted": 2039.067212049712,
+      "mae": 0.38402292723937864,
+      "rmse": 0.5738980031810995,
+      "corr": null,
+      "top_decile_capture": null
+    },
+    "by_frequency": null,
+    "by_decile": null,
+    "bgnbd_params": {
+      "r": 0.48915524240612546,
+      "alpha": 10.708221402823538,
+      "a": 0.5064502197382421,
+      "b": 3.612316600788945
+    },
+    "gamma_gamma_params": {
+      "p": 0.954368462959384,
+      "q": 62.582977438523656,
+      "v": 21540.920075175865
+    }
+  },
+  "margin": 0.2,
+  "data_mode": "synthetic",
+  "cleaning_rows_in": 426968,
+  "cleaning_rows_out": 425155,
+  "sql_matches_pandas": true
+}
